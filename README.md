@@ -1,5 +1,3 @@
-# Prop_calc
-Калькулятор винтов
 ```html
 <!DOCTYPE html>
 <html lang="ru" class="dark">
